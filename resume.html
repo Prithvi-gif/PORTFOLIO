@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prithvi Kumar Singh — Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 16mm 18mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: #18181b;
+      background: #ffffff;
+      font-size: 10pt;
+      line-height: 1.42;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .role {
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #52525b;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 10pt;
+      color: #3f3f46;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #d4d4d8;
+      margin-bottom: 14px;
+    }
+
+    section {
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #3f3f46;
+      border-bottom: 1px solid #e4e4e7;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    .item {
+      margin-bottom: 10px;
+    }
+
+    .item-header {
+      font-weight: 700;
+      font-size: 10pt;
+    }
+
+    .item-header a {
+      font-weight: 400;
+      font-size: 9.5pt;
+      color: #52525b;
+      text-decoration: none;
+    }
+
+    .tech {
+      font-size: 9.5pt;
+      color: #52525b;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin-left: 16px;
+      margin-top: 2px;
+    }
+
+    li {
+      margin-bottom: 2px;
+      color: #27272a;
+    }
+
+    .course-link {
+      font-size: 9.5pt;
+      color: #52525b;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 3px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="role">Computer Science Student</p>
+    <h1>Prithvi Kumar Singh</h1>
+    <p class="subtitle">First-year B.Tech, Computer Science and Engineering | NST-BLR</p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>
+      Builds small browser experiments around tokenization, sentence embeddings,
+      and prompt analysis while learning Java, Python, HTML, and CSS.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p class="item-header">B.Tech, Computer Science and Engineering | NST-BLR | First year</p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <p>Currently learning: Java, Python, HTML, CSS</p>
+    <p>Used in projects: JavaScript, Plotly.js, Transformers.js, Groq API</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="item">
+      <p class="item-header">
+        LLM-PIPE &nbsp;|&nbsp;
+        <a href="https://llm-pipe.vercel.app">llm-pipe.vercel.app</a>
+      </p>
+      <p class="tech">JavaScript | Plotly.js | Transformers.js</p>
+      <ul>
+        <li>Built an interactive tokenizer and vocabulary explorer with frequency-ranked tokens, token IDs, and unknown-token handling.</li>
+        <li>Implemented character-trigram and MiniLM sentence embeddings; reduced vectors to 3D with PCA and plotted sentence relationships.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <p class="item-header">
+        LLM-PLAYGROUND &nbsp;|&nbsp;
+        <a href="https://llm-playground-delta-ruddy.vercel.app">llm-playground-delta-ruddy.vercel.app</a>
+      </p>
+      <p class="tech">JavaScript | Groq API</p>
+      <ul>
+        <li>Built a prompt workspace with model selection, few-shot examples, and rule-based prompt-technique analysis.</li>
+        <li>Streamed chat completions and displayed time-to-first-token, tokens per second, and token-usage data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Coursework</h2>
+    <p>
+      Completed five issue-based tasks in the Exercism AWK repository: documented exercises,
+      checked behavior and test coverage, and made focused test-suite updates.
+    </p>
+    <a class="course-link" href="https://github.com/nst-org/exercism-awk">github.com/nst-org/exercism-awk</a>
+  </section>
+
+</body>
+</html>
